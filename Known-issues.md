@@ -1,3 +1,18 @@
+## Deb
+
+`dpkg-deb: error: control directory has bad permissions 777 (must be >=0755 and <=0775)`  
+
+solution:  
+
+edit `/etc/wsl.conf`
+```
+[automount]
+ enabled = true
+ root = /mnt/
+ options = "metadata,umask=22,fmask=11"
+ mountFsTab = false
+```
+
 ## AppImage
 
 1. dlopen(): error loading libfuse.so.2
