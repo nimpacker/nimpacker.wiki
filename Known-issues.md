@@ -5,7 +5,8 @@
 solution:  
 
 edit `/etc/wsl.conf`
-```
+
+```cfg
 [automount]
  enabled = true
  root = /mnt/
