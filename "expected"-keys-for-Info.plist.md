@@ -2,8 +2,6 @@ refs: https://gitlab.kitware.com/cmake/cmake/-/issues/24169
 
 the "expected" keys for Info.plist have changed and sane default values are:
 
-Here are the keys wrapped in markdown for easy reference:
-
 - **`CFBundleExecutable`** - This has to match the output name of the binary, otherwise Xcode's automatic codesigning can fail.
 
 - **`CFBundleIconFile`** - Commonly just set to AppIcon for use with an AppIcon.appiconset (either added directly as a target source or via an xcassets bundle), should match the name of the iconset from the Resources bundle directory.
